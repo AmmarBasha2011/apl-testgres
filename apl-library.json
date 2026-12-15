@@ -1,0 +1,20 @@
+{
+  "name": "testgres",
+  "package": "testgres",
+  "version": "1.0.0",
+  "title": "مكتبة testgres للغة APL",
+  "description": "مكتبة testgres للغة APL. كلمات عربية للغة APL تلف حزمة testgres.",
+  "entry": "testgres_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "testgres"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "testgres"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-testgres"
+}
